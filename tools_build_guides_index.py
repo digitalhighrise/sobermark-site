@@ -4,7 +4,9 @@ import os, re, html
 ROOT = os.path.dirname(os.path.abspath(__file__))
 GUIDES = os.path.join(ROOT, 'guides')
 
+HOWTO = {'how-to-stop-drinking','what-happens-when-you-stop-drinking','how-to-stop-alcohol-cravings','a-month-without-alcohol'}
 SECTIONS = [
+    ('Stopping drinking', lambda s: s in HOWTO),
     ('Best of 2026', lambda s: s.startswith('best-')),
     ('Head to head', lambda s: '-vs-' in s),
     ('Alternatives', lambda s: s.endswith('-alternatives')),
@@ -89,7 +91,7 @@ urls = ['<url><loc>https://sobermark.app/</loc><lastmod>2026-08-04</lastmod><cha
         '<url><loc>https://sobermark.app/terms.html</loc><lastmod>2026-09-11</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>',
         '<url><loc>https://sobermark.app/guides/</loc><lastmod>2026-10-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>']
 for s, t, d in arts:
-    urls.append(f'<url><loc>https://sobermark.app/guides/{s}.html</loc><lastmod>2026-10-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>')
+    urls.append(f'<url><loc>https://sobermark.app/guides/{s}.html</loc><lastmod>{"2026-12-24" if s in HOWTO else "2026-10-24"}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>')
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  ' + '\n  '.join(urls) + '\n</urlset>\n'
 open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(sm)
 print(f'index + sitemap written for {len(arts)} articles')
