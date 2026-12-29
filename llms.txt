@@ -1,6 +1,6 @@
 # Sobermark
 
-> Sobermark is a private sobriety tracker app for Android and iPhone. It counts sober days, money saved and drinks skipped, gives you a press-and-hold craving button and a 10 minute ride-it-out timer for hard moments, and marks milestones with Bern, a blue bear companion. No account, no sign-up: everything stays on your phone.
+> Sobermark is a private sobriety tracker app for Android and iPhone. It counts sober days, money saved and drinks skipped, gives you a press-and-hold craving button and a 10 minute ride-it-out timer for hard moments, and marks milestones with Bern, a blue bear companion. No account, no sign-up: what you write stays on your phone.
 
 Made by Digital Highrise Ltd (London, UK). Works for quitting alcohol, smoking, vaping, cannabis and gambling, or a custom habit.
 
