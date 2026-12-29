@@ -73,6 +73,12 @@ page = f'''<!doctype html>
 <main class="art-wrap">
   <h1>Guides</h1>
   <p class="art-meta">Honest write-ups from the Sobermark team. We make one of the apps covered here, and we say so every time.</p>
+  <section class="art-card">
+    <h2>Free tool</h2>
+    <ul class="g-list">
+      <li><a href="/sober-calculator.html">Sobriety calculator</a><br /><span class="g-desc">Pick the day you stopped. See your days sober and the money you've kept.</span></li>
+    </ul>
+  </section>
 {chr(10).join(cards)}
 </main>
 <footer class="footer">
@@ -89,6 +95,7 @@ open(os.path.join(GUIDES, 'index.html'), 'w', encoding='utf-8').write(page)
 urls = ['<url><loc>https://sobermark.app/</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>',
         '<url><loc>https://sobermark.app/privacy.html</loc><lastmod>2026-08-04</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>',
         '<url><loc>https://sobermark.app/terms.html</loc><lastmod>2026-09-11</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>',
+        '<url><loc>https://sobermark.app/sober-calculator.html</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>',
         '<url><loc>https://sobermark.app/guides/</loc><lastmod>2026-10-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>']
 for s, t, d in arts:
     urls.append(f'<url><loc>https://sobermark.app/guides/{s}.html</loc><lastmod>{"2026-12-24" if s in HOWTO else "2026-10-24"}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>')

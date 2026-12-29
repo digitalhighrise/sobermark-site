@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sobriety calculator: days sober and money saved | Sobermark</title>
+<meta name="description" content="Free sobriety calculator. Pick the day you stopped and what you used to spend, and see your days sober, the money you have kept and your next milestone. No sign-up.">
+<link rel="canonical" href="https://sobermark.app/sober-calculator.html">
+<meta name="theme-color" content="#9CD8FF">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sobermark">
+<meta property="og:title" content="How many days sober? How much money saved?">
+<meta property="og:description" content="Pick the day you stopped. See your days, your money and your next milestone. Free, no sign-up.">
+<meta property="og:url" content="https://sobermark.app/sober-calculator.html">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://sobermark.app/assets/og-calculator.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sobermark sobriety calculator: days sober and money saved">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fonts/google-sans-flex-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Sobriety calculator","url":"https://sobermark.app/sober-calculator.html","applicationCategory":"HealthApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","description":"Works out days sober, money saved and the next milestone from the day you stopped and what you used to spend each week.","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"publisher":{"@type":"Organization","name":"Digital Highrise Ltd","url":"https://sobermark.app/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How does the sobriety calculator count days?","acceptedAnswer":{"@type":"Answer","text":"It counts the days between the day you stopped and today. If you stopped yesterday, that is 1 day."}},
+{"@type":"Question","name":"How is the money saved worked out?","acceptedAnswer":{"@type":"Answer","text":"It takes what you used to spend in a week, divides it by 7, and multiplies that by your days. It is an estimate, so use a normal week and not your most expensive one."}},
+{"@type":"Question","name":"What if I slip?","acceptedAnswer":{"@type":"Answer","text":"Put in the new date and carry on. The days you did still happened, and the money you kept is still yours."}},
+{"@type":"Question","name":"Do you save what I type?","acceptedAnswer":{"@type":"Answer","text":"No. The sum is done in your browser. Your date and your spending are not sent to us or stored."}}
+]}
+</script>
+<style>
+@font-face{font-family:'Google Sans Flex Variable';font-style:normal;font-display:swap;font-weight:1 1000;src:url(/fonts/google-sans-flex-latin-wght-normal.woff2) format('woff2-variations')}
+:root{--sky:#9CD8FF;--sun:#FFE384;--coral:#FFB7A7;--mint:#A9E5C3;--lilac:#D3C4FF;--brand:#1E4BC4;--ink:#17337B;--muted:#4F608F;--line:#D3DEF4;--r:28px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.5 "Google Sans Flex Variable",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}h1,h2,h3{letter-spacing:-.02em;font-weight:660}img{display:block;max-width:100%;height:auto}a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.top{background:var(--sky);padding:20px 0 64px}
+.nav{display:flex;align-items:center;justify-content:space-between;background:#fff;border-radius:20px;height:64px;padding:0 10px 0 22px}
+.nav img{height:26px;width:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:46px;padding:0 22px;border-radius:99px;border:0;background:var(--brand);color:#fff;font:inherit;font-weight:650;font-size:16px;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn:hover{background:#173EA6}.btn.quiet{background:#EAF1FF;color:var(--brand)}.btn.quiet:hover{background:#DCE7FF}
+.head{padding:52px 0 32px;max-width:760px}
+h1{font-size:clamp(40px,6.2vw,68px);line-height:1.04}
+.head p{font-size:20px;margin-top:16px;max-width:560px}
+.tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:stretch}
+.card{background:#fff;border-radius:var(--r);padding:30px}
+fieldset{border:0;padding:0;margin:0 0 26px;min-width:0}legend,.lab{display:block;padding:0;font-weight:650;font-size:17px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;cursor:pointer}.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:block;padding:10px 16px;border-radius:99px;background:#EEF3FD;font-weight:600;font-size:16px}
+.chips input:checked+span{background:var(--brand);color:#fff}.chips input:focus-visible+span{outline:3px solid var(--brand);outline-offset:3px}
+.field{margin-bottom:26px}.field:last-child{margin-bottom:0}
+.in{width:100%;height:56px;border:2px solid var(--line);border-radius:16px;background:#fff;color:var(--ink);font:inherit;font-size:18px;font-weight:600;padding:0 16px;min-width:0;-webkit-appearance:none;appearance:none}
+.in:focus{outline:0;border-color:var(--brand)}.row{display:flex;gap:10px}.row select{width:96px;flex:none;-webkit-appearance:auto;appearance:auto}
+.hint{color:var(--muted);font-size:15px;margin-top:8px}
+.res{display:grid;grid-template-columns:1fr;gap:20px;grid-template-rows:auto 1fr}
+.days{position:relative}.eg{position:absolute;right:24px;top:24px;background:var(--sun);border-radius:99px;padding:5px 13px;font-size:14px;font-weight:650}
+.big{font-size:clamp(72px,10vw,112px);font-weight:680;line-height:.95;letter-spacing:-.045em;color:var(--brand);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.unit{font-size:26px;font-weight:650;letter-spacing:-.01em;margin-top:6px}.also{color:var(--muted);margin-top:4px}
+.bar{height:14px;border-radius:99px;background:#DCE7FF;overflow:hidden;margin-top:22px}.bar i{display:block;height:100%;border-radius:99px;background:var(--brand);transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.next{margin-top:9px;font-weight:600;font-size:16px}
+.money{background:var(--sun);position:relative;overflow:hidden;min-height:204px;padding-right:200px}
+.money .amt{font-size:clamp(44px,5.8vw,64px);font-weight:680;letter-spacing:-.035em;line-height:1.05;font-variant-numeric:tabular-nums}
+.money p{font-weight:600;font-size:18px}.money img{position:absolute;right:8px;bottom:0;width:190px}
+.go{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:20px}.go p{font-size:16px;font-weight:550}
+section{padding:72px 0}h2{font-size:clamp(30px,4.2vw,44px);line-height:1.1}
+.sub{font-size:19px;color:var(--muted);margin-top:10px;max-width:620px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.tile{border-radius:var(--r);padding:28px}
+.tile p{font-weight:600;font-size:18px}.tile b{display:block;font-size:clamp(34px,4.4vw,50px);font-weight:680;letter-spacing:-.035em;line-height:1.1;margin-top:4px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.app{background:var(--mint);padding:0;overflow:hidden}
+.app .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}.app .txt{padding:72px 0}
+.app p{font-size:19px;margin-top:14px;max-width:520px}
+.stores{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:26px}.stores a{display:block}.stores .ap img{height:56px;width:auto}.stores .gp img{height:82px;width:auto;margin:-13px -10px}
+.phone{width:300px;justify-self:center;align-self:end;border:10px solid #0F1530;border-bottom:0;border-radius:46px 46px 0 0;overflow:hidden;height:470px;margin-top:56px}
+.phone img{width:100%}
+.faq{max-width:760px}.faq h3{font-size:21px;margin-top:28px}.faq p{margin-top:6px;color:var(--muted)}
+.faq .note{background:#EEF3FD;border-radius:20px;padding:20px 24px;margin-top:36px}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:15px}footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}footer nav{display:flex;gap:20px;flex-wrap:wrap}
+@media(max-width:860px){.tool{grid-template-columns:minmax(0,1fr)}.tiles{grid-template-columns:1fr;gap:12px}.tile{padding:22px 26px}.app .wrap{grid-template-columns:1fr;gap:0}.app .txt{padding:56px 0 0}.phone{margin-top:36px;height:400px}}
+@media(max-width:560px){.wrap{padding:0 16px}.top{padding:12px 0 40px}.head{padding:32px 4px 22px}.head p{font-size:18px}.card{padding:22px;border-radius:24px}.res,.tool{gap:12px}.money{padding-right:138px;min-height:170px}.money img{width:140px;right:0}section{padding:52px 0}.nav{padding-left:16px}.nav .btn{padding-left:16px;padding-right:16px}.nav img{height:23px}.chips span{padding:9px 14px}.go .btn{flex:1}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script defer src="/analytics.js"></script>
+</head>
+<body>
+<div class="top"><div class="wrap">
+  <header class="nav"><a href="/" aria-label="Sobermark home"><img src="/assets/logo-full-nav.webp" alt="Sobermark" width="462" height="88"></a><a class="btn js-get" data-where="nav" href="#app">Get the app</a></header>
+  <main>
+  <div class="head"><h1>Sobriety calculator</h1><p>Pick the day you stopped. See your days sober, the money you've kept and what comes next.</p></div>
+  <div class="tool">
+    <form class="card" id="f" autocomplete="off">
+      <fieldset><legend>What did you stop?</legend><div class="chips">
+        <label><input type="radio" name="h" value="alcohol" checked><span>Alcohol</span></label>
+        <label><input type="radio" name="h" value="smoking"><span>Smoking</span></label>
+        <label><input type="radio" name="h" value="vaping"><span>Vaping</span></label>
+        <label><input type="radio" name="h" value="weed"><span>Weed</span></label>
+        <label><input type="radio" name="h" value="gambling"><span>Gambling</span></label>
+        <label><input type="radio" name="h" value="other"><span>Something else</span></label>
+      </div></fieldset>
+      <div class="field"><label class="lab" for="d">What day did you stop?</label><input class="in" id="d" type="date" required><p class="hint" id="dh">Not started yet? Pick a day coming up.</p></div>
+      <div class="field"><label class="lab" for="a">What did you spend in a normal week?</label><div class="row"><select class="in" id="c" aria-label="Currency"><option value="GBP">£</option><option value="USD">$</option><option value="EUR">€</option><option value="AUD">A$</option><option value="CAD">C$</option><option value="NZD">NZ$</option><option value="INR">₹</option></select><input class="in" id="a" type="number" inputmode="decimal" min="0" max="100000" step="any" value="40"></div><p class="hint">A rough guess is fine.</p></div>
+      <noscript><p class="hint">This calculator needs JavaScript switched on.</p></noscript>
+    </form>
+    <div class="res">
+      <div class="card days" aria-live="polite" aria-atomic="true"><span class="eg" id="eg">Example</span><div class="big" id="n">30</div><div class="unit" id="u">days sober</div><p class="also" id="al">4 weeks and 2 days</p><div class="bar" aria-hidden="true"><i id="b" style="width:0"></i></div><p class="next" id="nx"></p></div>
+      <div class="card money"><p id="ml">Money you've kept</p><div class="amt" id="m">£171</div><img src="/assets/mascots/bern-savings.webp" alt="Bern the blue bear holding a piggy bank" width="768" height="768"></div>
+    </div>
+  </div>
+  <div class="go"><button class="btn" id="s" type="button">Save as a picture</button><p>What you type stays on this page. We don't see it or save it.</p></div>
+  </main>
+</div></div>
+
+<section><div class="wrap"><h2>What it adds up to</h2><p class="sub">What you keep by not spending it, starting from your day one.</p>
+<div class="tiles"><div class="tile" style="background:var(--coral)"><p>In 1 month</p><b id="p1"></b></div><div class="tile" style="background:var(--lilac)"><p>In 6 months</p><b id="p6"></b></div><div class="tile" style="background:var(--sky)"><p>In 1 year</p><b id="p12"></b></div></div></div></section>
+
+<section class="app" id="app"><div class="wrap"><div class="txt"><h2>Let your phone keep count</h2><p>Sobermark counts your days and your money by itself. When a craving hits, there's a button to hold for 7 seconds. And Bern the bear grows his home with you.</p><p>Free to use. No account.</p>
+<div class="stores"><a class="ap js-store" data-store="apple" href="https://apps.apple.com/app/sober-tracker-sobermark/id6802116915"><img src="/assets/badges/app-store.svg" alt="Download Sobermark on the App Store" width="150" height="50"></a><a class="gp js-store" data-store="google" href="https://play.google.com/store/apps/details?id=app.sobermark&amp;referrer=utm_source%3Dsobermark.app%26utm_campaign%3Dcalculator"><img src="/assets/badges/google-play.png" alt="Get Sobermark on Google Play" width="212" height="82"></a></div></div>
+<div class="phone"><img src="/assets/app/home.webp" alt="The Sobermark home screen showing days clean and level" width="780" height="1688" loading="lazy"></div></div></section>
+
+<section><div class="wrap faq"><h2>Questions</h2>
+<h3>How does it count days?</h3><p>It counts the days between the day you stopped and today. If you stopped yesterday, that is 1 day.</p>
+<h3>How is the money saved worked out?</h3><p>It takes what you used to spend in a week, divides it by 7, and multiplies that by your days. It is an estimate, so use a normal week and not your most expensive one.</p>
+<h3>What if I slip?</h3><p>Put in the new date and carry on. The days you did still happened, and the money you kept is still yours.</p>
+<h3>Do you save what I type?</h3><p>No. The sum is done in your browser. Your date and your spending are not sent to us or stored.</p>
+<p class="note">If you drink heavily or every day, stopping suddenly can be dangerous. Talk to a doctor first. The <a href="https://www.nhs.uk/conditions/alcohol-misuse/">NHS page on alcohol</a> explains where to get help.</p>
+<p style="margin-top:28px">More: <a href="/guides/how-to-stop-drinking.html">How to stop drinking</a>, <a href="/guides/a-month-without-alcohol.html">a month without alcohol</a>, <a href="/guides/how-to-stop-alcohol-cravings.html">how to stop cravings</a>.</p>
+</div></section>
+<footer><div class="wrap"><span>Sobermark by Digital Highrise Ltd. A self-help tool, not medical care.</span><nav aria-label="Footer"><a href="/">Home</a><a href="/guides/">Guides</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav></div></footer>
+<script src="/js/sober-calculator.js"></script>
+</body></html>

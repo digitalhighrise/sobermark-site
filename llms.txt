@@ -15,6 +15,7 @@ Made by Digital Highrise Ltd (London, UK). Works for quitting alcohol, smoking, 
 - [Google Play](https://play.google.com/store/apps/details?id=app.sobermark)
 - [App Store](https://apps.apple.com/app/sober-tracker-sobermark/id6802116915)
 - [Homepage](https://sobermark.app/)
+- [Sobriety calculator: days sober and money saved, free, no sign-up](https://sobermark.app/sober-calculator.html)
 - [Guides: comparisons of sobriety apps](https://sobermark.app/guides/)
 - [Best sobriety apps in 2026](https://sobermark.app/guides/best-sobriety-apps-2026.html)
 - [Best sober day counter apps in 2026](https://sobermark.app/guides/best-sober-day-counter-apps-2026.html)
